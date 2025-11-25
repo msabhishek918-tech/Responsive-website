@@ -1,0 +1,71 @@
+:root{
+  --accent: #E3F2FD;
+  --accent-dark: #063047;
+}
+
+/* NAVBAR */
+.navbar-custom {
+  background-color: var(--accent);
+  box-shadow: 0 4px 18px rgba(3,50,60,0.06);
+}
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+  color: var(--accent-dark) !important;
+  font-weight: 600;
+}
+.navbar-custom .nav-link:hover {
+  color: #031d29 !important;
+}
+.btn-search {
+  border-color: rgba(3,50,60,0.12);
+  color: var(--accent-dark);
+  background: transparent;
+}
+
+/* CAROUSEL */
+.carousel .carousel-item img {
+  object-fit: cover;
+  height: 60vh;
+  width: 100%;
+}
+@media (max-width: 768px) {
+  .carousel .carousel-item img { height: 40vh; }
+}
+.carousel-caption {
+  background: rgba(0,0,0,0.35);
+  padding: .8rem 1rem;
+  border-radius: .5rem;
+}
+
+/* PRODUCT CARDS */
+.product-card .card-img-top {
+  height: 220px;
+  object-fit: contain;
+  background: #fff;
+  padding: 1rem;
+}
+.product-card .card-body {
+  display: flex;
+  flex-direction: column;
+}
+.btn-buy {
+  background-color: var(--accent-dark);
+  color: #fff;
+  border: none;
+}
+
+/* FOOTER */
+.site-footer {
+  background: #03242c;
+  color: #fff;
+  padding: 2rem 0;
+}
+
+/* MAP */
+.map-ratio { aspect-ratio: 16 / 9; }
+
+/* UTILITIES */
+.price { color: #d90429; font-weight: 700; font-size: 1.15rem; }
+
+/* Small tweaks */
+a { text-decoration: none; }

@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>iPhone Zone</title>
+
+  <link rel="icon" href="images/502-5024957_logo-apple-clipart-apple-logo-clip-art-iphone.png">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-md navbar-custom bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand text-white" href="#">iPhone Zone</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav me-auto mb-2 mb-md-0">
+          <li class="nav-item "><a class="nav-link text-white" href="#">Home</a></li>
+          <li class="nav-item "><a class="nav-link text-white" href="#order">Orders</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">Deals</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Latest Offers</a></li>
+              <li><a class="dropdown-item" href="#">Trade-in Deals</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Seasonal Sale</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link text-white" href="#footer">Location</a></li>
+        </ul>
+
+        <form class="d-flex align-items-center" role="search" onsubmit="return false;">
+          <input class="form-control me-2" type="search" placeholder="Search phones or models" aria-label="Search">
+          <button class="btn btn-outline-secondary btn-search" type="submit"><i class="bi bi-search"></i></button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO / CAROUSEL -->
+  <header class="mt-5 pt-4">
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" aria-label="Featured phones">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+          aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+
+      <div class="carousel-inner" style="margin-top: -16px;">
+        <div class="carousel-item active">
+          <img src="images/highlights_design_endframe__flnga0hibmeu_large.jpg" class="d-block w-100" alt="iPhone 17 Pro">
+          <div class="carousel-caption d-none d-md-block text-start">
+            <h3 class="mb-1">iPhone 17 Pro</h3>
+            <p>Innovative design for ultimate performance and battery life.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="images/iphone-15-pro-colors.avif" class="d-block w-100" alt="iPhone 15 series">
+          <div class="carousel-caption d-none d-md-block text-start">
+            <h3 class="mb-1">iPhone 15 Series</h3>
+            <p>Available in black titanium, white titanium, blue titanium, and natural titanium.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="images/68c416cd56e8a-apple-iphone-16-pro-max-260742619-16x9.avif" class="d-block w-100" alt="iPhone 16">
+          <div class="carousel-caption d-none d-md-block text-start">
+            <h3 class="mb-1">iPhone 16</h3>
+            <p>Dynamic Island, 48MP main camera, and USB-C in a refined design.</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ORDER / PRODUCTS -->
+  <main class="container my-5" id="order">
+    <h2 class="mb-4 text-center">Order Now</h2>
+
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-sm-12 col-md-6 col-lg-4">
+        <div class="card product-card h-100 border-2 border-dark">
+          <img src="images/iphone-17-pro-finish-select-202509-6-9inch-cosmicorange.webp" class="card-img-top"
+            alt="iPhone 17 Pro Sunset Orange">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">iPhone 17 Pro — Sunset Orange</h5>
+            <p class="card-text text-muted small">Premium titanium finish, ProMotion XDR display, and A19 Pro power.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <div class="price text-danger">₹1,54,900</div>
+              <div>
+                <a href="#" class="btn btn-sm btn-buy me-2">Order now</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-sm-12 col-md-6 col-lg-4">
+        <div class="card product-card h-100 border-2 border-dark">
+          <img src="images/iphone-17-pro-finish-select-202509-6-9inch-silver.webp" class="card-img-top"
+            alt="iPhone 17 Pro Silver">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">iPhone 17 Pro — Silver</h5>
+            <p class="card-text text-muted small">Sleek polished titanium look, vivid ProMotion XDR display, A19 Pro chip.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <div class="price text-danger">₹1,49,900</div>
+              <div>
+                <a href="#" class="btn btn-sm btn-buy me-2">Order now</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-sm-12 col-md-6 col-lg-4">
+        <div class="card product-card h-100 border-2 border-dark">
+          <img src="images/iphone-17-pro-storage-select-202509-6-3inch-deepblue.webp" class="card-img-top"
+            alt="iPhone 17 Pro Deep Blue">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">iPhone 17 Pro — Deep Blue</h5>
+            <p class="card-text text-muted small">Rich titanium finish, A19 Pro power, and upgraded quad-camera.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <div class="price text-danger">₹1,69,900</div>
+              <div>
+                <a href="#" class="btn btn-sm btn-buy me-2">Order now</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-sm-12 col-md-6 col-lg-4">
+        <div class="card product-card h-100 border-2 border-dark">
+          <img src="images/feature.webp" class="card-img-top" alt="iPhone 16 Pro">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">iPhone 16 Pro</h5>
+            <p class="card-text text-muted small">Brighter ProMotion XDR display and A18 Pro chip for speed and gaming.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <div class="price text-danger">₹1,14,999</div>
+              <div>
+                <a href="#" class="btn btn-sm btn-buy me-2">Order now</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-sm-12 col-md-6 col-lg-4">
+        <div class="card product-card h-100 border-2 border-dark">
+          <img src="images/316879_0_DNKyPaUAl.webp" class="card-img-top" alt="iPhone 15">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">iPhone 15</h5>
+            <p class="card-text text-muted small">Lightweight design, Super Retina XDR display, and A16 performance.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <div class="price text-danger">₹51,999</div>
+              <div>
+                <a href="#" class="btn btn-sm btn-buy me-2">Order now</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-sm-12 col-md-6 col-lg-4">
+        <div class="card product-card h-100 border-2 border-dark">
+          <img src="images/15PMBlack-S1_6e5bdfcc-db3e-41ad-956b-6223fa38bb3c.webp" class="card-img-top" alt="iPhone 15 Pro">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">iPhone 15 Pro</h5>
+            <p class="card-text text-muted small">Titanium design, A17 Pro chip, and Pro-level camera performance.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <div class="price text-danger">₹1,34,900</div>
+              <div>
+                <a href="#" class="btn btn-sm btn-buy me-2">Order now</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div> <!-- /.row -->
+  </main>
+
+  <!-- FOOTER / LOCATION -->
+  <footer id="footer" class="site-footer">
+    <div class="container-fluid bg-dark">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6" style="margin-bottom: 170px;">
+          <h1 class="mb-1 text-white">iPhone Zone</h1>
+          <h3 class="mb-1 text-white">Kochi</h3>
+          <h3 class="mb-1 text-white">Kerala</h3>
+          <p class="mb-1 text-white">Tel: 35786 40976</p>
+          <p class="mb-1 text-white">Email: iphonezone@gmail.com</p>
+          <p class="mb-0 text-white">Website: www.iphonezone.com</p>
+        </div>
+
+        <div class="col-lg-6">
+          <!-- HTML (place where you want the map) -->
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1965.0031700141033!2d76.26345698455262!3d9.933429327103806!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b08730f810fd53d%3A0xacae3aa002984036!2sMaradu%2C%20Ernakulam%2C%20Kochi%2C%20Kerala!5e0!3m2!1sen!2sin!4v1763994105952!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+<!-- Load Google Maps JS (replace YOUR_API_KEY_HERE) -->
+<script async
+  src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY_HERE&callback=initMap">
+</script>
+
+<script>
+  // initMap will be called by Google Maps script
+  function initMap() {
+    // Coordinates for Forum Kochi (example)
+    const center = { lat: 9.9391365, lng: 76.3260879 };
+
+    const map = new google.maps.Map(document.getElementById("map"), {
+      center: center,
+      zoom: 13,
+      gestureHandling: "auto",
+      mapTypeControl: false,
+      fullscreenControl: true,
+    });
+
+    // marker
+    const marker = new google.maps.Marker({
+      position: center,
+      map: map,
+      title: "iPhone Zone (Forum Kochi)",
+    });
+
+    // Optional: InfoWindow
+    const info = new google.maps.InfoWindow({
+      content: "<strong>iPhone Zone</strong><br>Kochi, Kerala"
+    });
+
+    marker.addListener("click", () => info.open(map, marker));
+  }
+</script>
+
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
